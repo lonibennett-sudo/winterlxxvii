@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Winter LXXVII</title>
+<meta name="description" content="Winter LXXVII. Designer, Writer, Gardener and Creator of The Coterie Nexus. Find me everywhere from here.">
+<meta property="og:title" content="Winter LXXVII">
+<meta property="og:description" content="Designer, Writer, Gardener and Creator of The Coterie Nexus.">
+<meta property="og:image" content="https://winterlxxvii.com/images/winter.jpg">
+<meta property="og:url" content="https://winterlxxvii.com/">
+<meta name="theme-color" content="#F3EEF7">
+<link rel="icon" type="image/png" href="images/dn-helix.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Caprasimo&family=TikTok+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#14091F;
+  --panel:#242129;
+  --cream:#f8f5f0;
+  --paper:#fdfbf7;
+  --void:#0a0a0a;
+  --purple:#390099;
+  --amber:#FFBD00;
+  --raspberry:#9E0059;
+  --fuchsia:#FF0054;
+  --sticky:#FFE499;
+  --rust:#C43F00;
+  --display:'Caprasimo',Georgia,serif;
+  --body:'TikTok Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --hand:'Caveat',cursive;
+  --shadow:0 14px 30px rgba(20,9,31,0.14);
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#F3EEF7;color:var(--ink);font-family:var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.page{position:relative;overflow:hidden;min-height:100vh}
+.weave,.fade{position:absolute;left:0;right:0;top:0;height:260px;pointer-events:none}
+.weave{background:url(images/weave.jpg) repeat-x;background-size:900px auto;opacity:1}
+.fade{background:linear-gradient(180deg,rgba(243,238,247,0) 0%,rgba(243,238,247,0) 45%,#F3EEF7 100%)}
+.wrap{position:relative;max-width:1440px;margin:0 auto;padding:64px 72px 48px;display:flex;flex-direction:column;gap:36px}
+.eyebrow{margin:0;font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--raspberry)}
+h1{margin:6px 0 0;font-family:var(--display);font-weight:400;font-size:60px;line-height:1}
+header h1{color:#fff;text-shadow:0 2px 14px rgba(20,9,31,.55)}
+header .eyebrow{color:var(--amber);text-shadow:0 1px 8px rgba(20,9,31,.6)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
+.card{position:relative;border-radius:16px;box-shadow:var(--shadow)}
+.tile{display:flex;flex-direction:column;justify-content:flex-end;transition:transform .25s ease,box-shadow .25s ease}
+a.tile:hover,button.tile:hover,a.tile:focus-visible,button.tile:focus-visible{transform:translateY(-4px)}
+.tile:focus-visible{outline:3px solid var(--sticky);outline-offset:4px}
+button.tile{font:inherit;text-align:left;cursor:pointer;width:100%;border:none}
+.title{font-family:var(--display);line-height:1}
+.note{position:absolute;top:-14px;right:22px;width:150px;padding:12px 14px;background:var(--paper);font-family:var(--hand);font-size:22px;line-height:1.05;box-shadow:0 8px 18px rgba(0,0,0,.4)}
+.soon{align-self:flex-start;font-family:var(--hand);font-size:26px;line-height:1;color:var(--sticky);transform:rotate(-3deg);transform-origin:left}
+.lock{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.label{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+
+.hello{grid-column:span 4;min-height:300px;padding:28px;background:#fff;color:#1a1a1a;display:flex;gap:22px;align-items:center}
+.polaroid{flex:none;width:150px;padding:10px 10px 30px;background:#fff;transform:rotate(-4deg);box-shadow:0 10px 22px rgba(20,9,31,.25);position:relative}
+.polaroid img{width:130px;height:130px;object-fit:cover}
+.polaroid span{position:absolute;left:0;right:0;bottom:4px;text-align:center;font-family:var(--hand);font-size:20px}
+.hello h2{margin:0 0 10px;font-family:var(--display);font-weight:400;font-size:34px;line-height:1.05;color:var(--purple)}
+.hello p{margin:0;font-size:16px;line-height:1.5;color:#3a3a3a}
+
+.desk{grid-column:span 5;min-height:300px;padding:28px 32px;background:#fff;border:1px solid rgba(20,9,31,.08);display:flex;gap:28px;align-items:center}
+.sticky{flex:none;width:210px;min-height:200px;padding:22px;background:var(--sticky);color:#1a1a1a;transform:rotate(-3deg);box-shadow:0 12px 26px rgba(20,9,31,.18);display:flex;flex-direction:column;gap:8px}
+.sticky p{margin:0}
+.sticky .label{font-size:11px}
+.sticky .hand{font-family:var(--hand);font-size:32px;line-height:1.05}
+.desk .label{margin:0 0 10px;color:var(--raspberry)}
+.desk .quote{margin:0;color:var(--ink);font-family:var(--display);font-size:28px;line-height:1.15}
+
+.threads{grid-column:span 3;min-height:300px;padding:28px;background:var(--fuchsia);color:#fff}
+.threads .title{font-size:44px}
+.threads .handle{margin-top:6px;font-size:20px;font-weight:700}
+
+.brand{grid-column:span 4;min-height:260px;padding:30px;gap:10px}
+.brand .title{font-size:44px}
+.brand .sub{font-size:16px}
+.cyberminx{background:var(--purple);color:#fff}
+.cyberminx .note{color:var(--purple);transform:rotate(5deg)}
+.cyberminx .sub{color:rgba(255,255,255,.85)}
+.sprout{background:var(--amber);color:#1a1a1a}
+.sprout .note{color:#1a1a1a;transform:rotate(-4deg)}
+.coterie{background:var(--raspberry);color:#fff}
+.coterie .title{font-size:38px;line-height:1.05}
+.coterie .sub{color:rgba(255,255,255,.88)}
+
+.small{grid-column:span 3;min-height:180px;padding:24px 26px}
+.small .title{font-size:40px}
+.pinterest{background:var(--fuchsia);color:#fff}
+.spill{background:#fff;color:#1a1a1a;border:1px solid rgba(20,9,31,.08)}
+.spill .hand{margin-top:2px;font-family:var(--hand);font-size:22px;color:var(--raspberry)}
+.upwork{background:#fff;color:#1a1a1a;border:1px solid rgba(20,9,31,.08);justify-content:space-between}
+.upwork .label{color:var(--rust)}
+.upwork .row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:6px}
+.upwork .hand{font-family:var(--hand);font-size:22px;color:var(--purple)}
+.upwork .lock{color:var(--purple)}
+button.studio{background:var(--void);color:#fff;border:1px solid rgba(255,255,255,.14);justify-content:space-between}
+.studio .label{color:var(--amber)}
+.studio .title{font-size:32px;line-height:1.05}
+.studio .desc{display:block;margin:6px 0;font-size:15px;color:rgba(255,255,255,.78)}
+.studio .lock{color:var(--sticky)}
+
+footer{display:flex;justify-content:flex-end;padding-top:20px;border-top:1px solid rgba(20,9,31,.14)}
+footer img{height:40px;width:auto;opacity:.9}
+
+dialog{width:min(600px,calc(100% - 32px));max-height:calc(100% - 32px);overflow:auto;padding:40px 44px;border:none;border-radius:16px;background:var(--cream);color:#1a1a1a;box-shadow:0 24px 60px rgba(0,0,0,.55);font-family:var(--body)}
+dialog::backdrop{background:rgba(10,6,18,.8)}
+.dhead{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:18px}
+.dhead .lock{color:var(--raspberry);margin-bottom:8px}
+.dhead h2{margin:0;font-family:var(--display);font-weight:400;font-size:34px;line-height:1.1;color:var(--purple)}
+.close{flex:none;width:44px;height:44px;border:none;border-radius:50%;background:#fff;color:#1a1a1a;box-shadow:0 4px 12px rgba(20,9,31,.18);cursor:pointer;display:flex;align-items:center;justify-content:center}
+form{display:flex;flex-direction:column;gap:14px}
+form p{margin:0;font-size:16px;line-height:1.55;color:#3a3a3a}
+label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600}
+input,textarea,select{width:100%;padding:12px 14px;border:1px solid #d8d3ca;border-radius:10px;background:#fff;font:inherit;font-size:16px;font-weight:400;color:#1a1a1a}
+input{height:48px}
+textarea{resize:vertical}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--purple);outline-offset:1px}
+.send{align-self:flex-start;height:50px;padding:0 28px;border:none;border-radius:10px;background:var(--purple);color:#fff;font:inherit;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 10px 22px rgba(57,0,153,.3)}
+.send:disabled{opacity:.6;cursor:wait}
+.err{color:#9E0059;font-weight:600}
+.thanks{display:none}
+.thanks p{margin:0}
+.thanks .big{font-family:var(--display);font-size:28px;line-height:1.15;margin-bottom:6px}
+.thanks .hand{font-family:var(--hand);font-size:24px;color:var(--raspberry)}
+dialog.is-sent form{display:none}
+dialog.is-sent .thanks{display:block}
+
+@media (max-width:1180px){
+  .wrap{padding:56px 40px 40px}
+  .grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:22px}
+  .hello,.desk{grid-column:span 6}
+  .threads{grid-column:span 6;min-height:160px}
+  .brand{grid-column:span 3}
+  .coterie{grid-column:span 6}
+  .small{grid-column:span 3}
+}
+@media (max-width:700px){
+  .weave,.fade{height:200px}
+  .wrap{padding:40px 20px 32px;gap:18px}
+  .eyebrow{font-size:12px}
+  h1{font-size:44px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}
+  .hello,.desk,.threads,.brand,.coterie,.upwork,.studio{grid-column:span 2}
+  .hello{min-height:0;padding:22px;gap:18px}
+  .polaroid{width:124px;padding:8px 8px 26px}
+  .polaroid img{width:108px;height:108px}
+  .polaroid span{font-size:18px;bottom:3px}
+  .hello h2{font-size:28px;margin-bottom:8px}
+  .hello p{font-size:15px}
+  .desk{min-height:0;padding:24px;flex-direction:column;align-items:flex-start;gap:20px}
+  .sticky{min-height:160px;padding:20px}
+  .sticky .hand{font-size:30px}
+  .desk .label{margin-bottom:8px}
+  .desk .quote{font-size:24px;line-height:1.2}
+  .threads{min-height:140px;padding:24px}
+  .threads .title{font-size:40px}
+  .brand{min-height:190px;padding:24px;gap:8px;margin-top:8px}
+  .brand .title{font-size:38px}
+  .coterie .title{font-size:32px}
+  .brand .sub{font-size:15px}
+  .note{right:16px;width:140px;padding:10px 12px;font-size:21px}
+  .small{grid-column:1 / -1;min-height:150px;padding:20px}
+  .small .title{font-size:28px}
+  .spill .hand{font-size:20px;line-height:1.05}
+  .upwork,.studio{min-height:0;padding:22px 24px;gap:8px}
+  .upwork .title{font-size:34px}
+  .upwork .hand{font-size:21px}
+  footer{border-top:none;padding-top:14px}
+  footer img{height:32px}
+  dialog{padding:28px 24px}
+  .dhead h2{font-size:30px}
+}
+@media (prefers-reduced-motion:reduce){.tile{transition:none}a.tile:hover,button.tile:hover{transform:none}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="weave" aria-hidden="true"></div>
+  <div class="fade" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <header>
+      <p class="eyebrow">winterlxxvii.com</p>
+      <h1>Winter LXXVII</h1>
+    </header>
+
+    <div class="grid">
+      <section class="card hello" aria-label="About Winter">
+        <div class="polaroid">
+          <img src="images/winter.jpg" alt="Winter, smiling" width="130" height="130">
+          <span aria-hidden="true">that's me</span>
+        </div>
+        <div>
+          <h2>Hi, I'm Winter.</h2>
+          <p>Designer, Writer, Gardener and Creator of The Coterie Nexus.</p>
+        </div>
+      </section>
+
+      <section class="card desk" aria-label="What I'm working on">
+        <div class="sticky">
+          <p class="label">Currently working on</p>
+          <p class="hand">2026 wrap up</p>
+        </div>
+        <div>
+          <p class="label">On my desk</p>
+          <p class="quote">I am so proud of my work ethic this year.</p>
+        </div>
+      </section>
+
+      <a class="card tile threads" href="https://www.threads.com/@winterlxxvii" target="_blank" rel="noopener">
+        <span class="title">Threads</span>
+        <span class="handle">@winterlxxvii →</span>
+      </a>
+
+      <a class="card tile brand cyberminx" href="https://cyberminx.org" target="_blank" rel="noopener">
+        <span class="note" aria-hidden="true">privacy for real people</span>
+        <span class="title">CyberMinx</span>
+        <span class="sub">Digital privacy and wellness.</span>
+        <span class="soon">coming soon</span>
+      </a>
+
+      <a class="card tile brand sprout" href="https://sproutchaser.com" target="_blank" rel="noopener">
+        <span class="note" aria-hidden="true">your one-stop gardening hub</span>
+        <span class="title">Sprout Chaser</span>
+        <span class="sub">Growing food in any space. Visit →</span>
+      </a>
+
+      <a class="card tile brand coterie" href="https://thecoterienexus.com" target="_blank" rel="noopener">
+        <span class="title">The Coterie Nexus</span>
+        <span class="sub">A community hub</span>
+        <span class="soon">coming soon</span>
+      </a>
+
+      <a class="card tile small pinterest" href="https://pin.it/57Fx8rytj" target="_blank" rel="noopener">
+        <span class="title">Pinterest →</span>
+      </a>
+
+      <a class="card tile small spill" href="https://spill.com/p/winterchick" target="_blank" rel="noopener">
+        <span class="title">Spill →</span>
+        <span class="hand">the group chat energy</span>
+      </a>
+
+      <button type="button" class="card tile small upwork" data-request="my Upwork">
+        <span class="label">Work with me</span>
+        <span>
+          <span class="row"><span class="title">Upwork</span><span class="hand">open for projects</span></span>
+          <span class="lock"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>By request only</span>
+        </span>
+      </button>
+
+      <button type="button" class="card tile small studio" data-request="my design portfolio">
+        <span class="label">My design studio</span>
+        <span>
+          <span class="title">Designexus Noir</span>
+          <span class="desc">Portfolio and case studies</span>
+          <span class="lock"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>By request only</span>
+        </span>
+      </button>
+    </div>
+
+    <footer>
+      <img src="images/dn-logo-purple.png" alt="Designexus Noir" width="163" height="40">
+    </footer>
+  </main>
+</div>
+
+<dialog id="request" aria-labelledby="request-title">
+  <div class="dhead">
+    <div>
+      <span class="lock"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>By request only</span>
+      <h2 id="request-title">Request access to <span id="target">my Upwork</span></h2>
+    </div>
+    <button type="button" class="close" aria-label="Close"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+  </div>
+  <form id="request-form" action="https://formspree.io/f/mljnzlvn" method="POST">
+    <input type="hidden" name="requested" id="requested" value="my Upwork">
+    <input type="hidden" name="_subject" id="subject" value="winterlxxvii.com access request">
+    <p>Thanks for stopping by! Share a little about yourself and what you're looking for, and I'll get back to you personally.</p>
+    <label>Your name<input name="name" type="text" autocomplete="name" required></label>
+    <label>Brand or company<input name="brand" type="text" autocomplete="organization" placeholder="Optional"></label>
+    <label>Email<input name="email" type="email" autocomplete="email" required></label>
+    <label>Is this for business or curiosity?<select name="reason" required><option value="" disabled selected>Choose one</option><option>Business</option><option>Curiosity</option></select></label>
+    <label>What brings you here?<textarea name="message" rows="4" required></textarea></label>
+    <p class="err" id="err" hidden>That didn't go through. Please try again in a minute.</p>
+    <button type="submit" class="send">Send request</button>
+  </form>
+  <div class="thanks" role="status">
+    <p class="big">Thank you. I'll be in touch.</p>
+    <p class="hand">keep an eye on your inbox</p>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var dlg=document.getElementById('request');
+  var form=document.getElementById('request-form');
+  var target=document.getElementById('target');
+  var requested=document.getElementById('requested');
+  var subject=document.getElementById('subject');
+  var err=document.getElementById('err');
+  var send=form.querySelector('.send');
+
+  document.querySelectorAll('[data-request]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var name=btn.getAttribute('data-request');
+      target.textContent=name;
+      requested.value=name;
+      subject.value='winterlxxvii.com access request: '+name;
+      dlg.classList.remove('is-sent');
+      err.hidden=true;
+      dlg.showModal();
+    });
+  });
+  dlg.querySelector('.close').addEventListener('click',function(){dlg.close();});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();});
+
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    err.hidden=true;
+    send.disabled=true;
+    fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}})
+      .then(function(r){
+        if(!r.ok)throw new Error('failed');
+        form.reset();
+        dlg.classList.add('is-sent');
+      })
+      .catch(function(){err.hidden=false;})
+      .then(function(){send.disabled=false;});
+  });
+})();
+</script>
+</body>
+</html>
